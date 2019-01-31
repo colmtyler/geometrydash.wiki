@@ -1,1 +1,1 @@
-Play [geometry dash](https://www.geometrydash.me/) free by avoiding the traps in all maps. 
+Play game free by avoiding the traps in all maps. 
